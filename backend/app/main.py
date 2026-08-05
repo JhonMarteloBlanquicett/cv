@@ -10,6 +10,8 @@ from app.core.config import get_settings
 from app.core.exceptions import ProviderAuthError
 
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 app = FastAPI(
